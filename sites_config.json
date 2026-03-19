@@ -1,0 +1,111 @@
+[
+  {
+    "name": "KISA 보호나라",
+    "category": "보안공지",
+    "url": "https://www.boho.or.kr/kr/bbs/list.do?bbsId=B0000133&menuNo=205020",
+    "base_url": "https://www.boho.or.kr",
+    "type": "table",
+    "row_selector": "table tbody tr",
+    "title_selector": "td:nth-child(2) a",
+    "date_selector": "td:nth-child(5)",
+    "link_attr": "href"
+  },
+  {
+    "name": "KISA 보호나라",
+    "category": "취약점 정보",
+    "url": "https://www.boho.or.kr/kr/bbs/list.do?bbsId=B0000134&menuNo=205021",
+    "base_url": "https://www.boho.or.kr",
+    "type": "table",
+    "row_selector": "table tbody tr",
+    "title_selector": "td:nth-child(2) a",
+    "date_selector": "td:last-child",
+    "link_attr": "href"
+  },
+  {
+    "name": "KISA 보호나라",
+    "category": "공지사항",
+    "url": "https://www.boho.or.kr/kr/bbs/list.do?bbsId=B0000132&menuNo=205065",
+    "base_url": "https://www.boho.or.kr",
+    "type": "table",
+    "row_selector": "table tbody tr",
+    "title_selector": "td:nth-child(2) a",
+    "date_selector": "td:nth-child(5)",
+    "link_attr": "href"
+  },
+  {
+    "name": "개인정보보호위원회",
+    "category": "자료실",
+    "url": "https://www.pipc.go.kr/np/cop/bbs/selectBoardList.do?bbsId=BS217&mCode=C020010000",
+    "base_url": "https://www.pipc.go.kr",
+    "type": "table",
+    "row_selector": "table tbody tr",
+    "title_selector": "a[href*='selectBoardArticle']",
+    "date_selector": "td:nth-child(4)",
+    "link_attr": "href"
+  },
+  {
+    "name": "보안뉴스",
+    "category": "최신뉴스",
+    "url": "https://www.boannews.com/media/t_list.asp",
+    "base_url": "https://www.boannews.com",
+    "type": "boannews",
+    "encoding": "euc-kr"
+  },
+  {
+    "name": "데일리시큐",
+    "category": "보안뉴스",
+    "url": "https://www.dailysecu.com/news/articleList.html?sc_section_code=S1N1",
+    "base_url": "https://www.dailysecu.com",
+    "type": "dailysecu"
+  },
+  {
+    "name": "ZDNet Korea",
+    "category": "IT뉴스",
+    "url": "https://zdnet.co.kr/news/?lstcode=0000",
+    "base_url": "https://zdnet.co.kr",
+    "type": "news_link",
+    "link_pattern": "/view/\\?no="
+  },
+  {
+    "name": "전자신문",
+    "category": "IT뉴스",
+    "url": "https://www.etnews.com/news/section.html?id1=03",
+    "base_url": "https://www.etnews.com",
+    "type": "news_link",
+    "link_pattern": "/\\d{14}"
+  },
+  {
+    "name": "디지털데일리",
+    "category": "IT뉴스",
+    "url": "https://www.ddaily.co.kr/page/all",
+    "base_url": "https://www.ddaily.co.kr",
+    "type": "news_link",
+    "link_pattern": "/page/view/"
+  },
+  {
+    "name": "아이뉴스24",
+    "category": "IT뉴스",
+    "url": "https://www.inews24.com/list/it",
+    "base_url": "https://www.inews24.com",
+    "type": "news_link",
+    "link_pattern": "/view/\\d+"
+  },
+  {
+    "name": "개인정보보호포털",
+    "category": "공지사항",
+    "url": "https://www.privacy.go.kr/front/bbs/bbsList.do?bbsNo=BBSMSTR_000000000001",
+    "base_url": "https://www.privacy.go.kr",
+    "type": "table",
+    "row_selector": "table tbody tr",
+    "title_selector": "td a",
+    "date_selector": "td:nth-child(4)",
+    "link_attr": "href"
+  },
+  {
+    "name": "금융보안원",
+    "category": "공지사항",
+    "url": "https://www.fsec.or.kr/bbs/66",
+    "base_url": "https://www.fsec.or.kr",
+    "type": "fsec"
+  }
+]
